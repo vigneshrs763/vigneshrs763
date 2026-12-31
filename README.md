@@ -267,6 +267,12 @@ Online Coding Challenge
 
 </div>
 
+<h2 align="center">🐍 My GitHub Contributions</h2>
+
+<div align="center">
+  <img width="95%" src="https://raw.githubusercontent.com/vigneshrs763/vigneshrs763/output/github-contribution-grid-snake.svg" />
+</div>
+
 ---
 
 ## `08` — LET'S CONNECT
