@@ -1,188 +1,98 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:19132F,50:49318A,100:087EAC&height=220&section=header&text=VIGNESH%20R%20S&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20AI%20%7C%20CLOUD&descSize=17&descAlignY=60"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090B18,45:34205F,100:087EAC&height=230&section=header&text=VIGNESH%20R%20S&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20AI%20BUILDER%20%7C%20CLOUD%20ENTHUSIAST&descSize=15&descAlignY=60&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=9B8CFF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Vignesh+R+S;Full+Stack+Developer;Technical+Lead+%40+Solzen;Building+AI+Powered+Applications;Turning+Ideas+Into+Reality"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=760&lines=Hey%2C+I'm+Vignesh+R+S+%F0%9F%91%8B;I+build+full-stack+web+applications;I+turn+ideas+into+useful+AI+products;Currently+Technical+Lead+at+Solzen;Always+learning.+Always+building."/>
 
 <br/>
 
 <a href="https://github.com/vigneshrs763">
-<img src="https://img.shields.io/badge/GitHub-vigneshrs763-181717?style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/badge/GitHub-vigneshrs763-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://github.com/vigneshrs763?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-PROJECTS-7656D6?style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/badge/Explore-My_Projects-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/FULL_STACK_DEVELOPMENT-7656D6?style=flat-square"/>
-<img src="https://img.shields.io/badge/AI_INTEGRATION-087EAC?style=flat-square"/>
-<img src="https://img.shields.io/badge/CLOUD_COMPUTING-008F87?style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=vigneshrs763&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
+
+## `01` — A LITTLE ABOUT ME
+
+I'm **Vignesh R S**, a Computer Science and Engineering student at the **Indian Institute of Information Technology, Tiruchirappalli**.
+
+I enjoy building complete products — from designing responsive interfaces to developing backend APIs, integrating databases and bringing AI-powered features into real applications.
+
+- 💼 Technical Lead at **Solzen**
+- 🧩 Interested in full-stack and backend engineering
+- 🤖 Building applications with AI and Gemini API
+- ☁️ Exploring cloud computing and system design
+- 🌱 Improving my problem-solving skills with DSA in C++
+
+---
+
+## `02` — WHAT I WORK WITH
 
 <div align="center">
 
-# DEVELOPER DASHBOARD
+### Languages
+<img src="https://skillicons.dev/icons?i=js,java,python,cpp&theme=dark"/>
 
-*An overview of my professional journey and technical interests.*
+### Frontend
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark"/>
+
+### Backend & Databases
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase&theme=dark"/>
+
+### Developer Tools
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark"/>
 
 </div>
 
-<table>
-<tr>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/01-7656D6?style=for-the-badge"/>
-<h2>03</h2>
-<b>PROJECTS</b>
-<br/>Full Stack & AI
-</td>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/02-087EAC?style=for-the-badge"/>
-<h2>03</h2>
-<b>EXPERIENCES</b>
-<br/>Professional Roles
-</td>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/03-008F87?style=for-the-badge"/>
-<h2>02</h2>
-<b>FINALIST</b>
-<br/>Hackathon Recognition
-</td>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/04-C47BDB?style=for-the-badge"/>
-<h2>04</h2>
-<b>CERTIFICATIONS</b>
-<br/>Learning & Growth
-</td>
-</tr>
-</table>
-
 ---
 
-## 👨‍💻 ABOUT ME
+## `03` — EXPERIENCE
 
 <table>
 <tr>
-<td width="65%" valign="top">
+<td width="100%">
 
-### Hi there! I'm Vignesh 👋
+<img src="https://img.shields.io/badge/MAR_2026—PRESENT-7C3AED?style=flat-square"/>
 
-I'm a Computer Science Engineering student at the **Indian Institute of Information Technology, Tiruchirappalli**.
-
-I'm passionate about full-stack development, backend engineering and integrating artificial intelligence into practical applications.
-
-Currently working as a **Technical Lead at Solzen**, with previous internship experience at FourKites and InternPe.
-
-- Building real-world web applications.
-- Developing backend systems and REST APIs.
-- Exploring AI-powered applications.
-- Learning cloud computing and system design.
-- Practising problem-solving and DSA.
-
-</td>
-<td width="35%" align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,js,java,cpp&perline=2"/>
-
-<br/><br/>
-
-**CURRENT FOCUS**
-
-Full Stack Development
-
-AI Integration
-
-Backend Engineering
-
-Cloud Computing
-
-</td>
-</tr>
-</table>
-
----
-
-## 🎓 EDUCATION
-
-<table>
-<tr>
-<td width="75%">
-
-### Indian Institute of Information Technology, Tiruchirappalli
-
-**B.Tech — Computer Science and Engineering**
-
-</td>
-<td align="right">
-
-**TRICHY, TAMIL NADU**
-
-2024 – 2028
-
-</td>
-</tr>
-</table>
-
----
-
-## 💼 PROFESSIONAL EXPERIENCE
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/CURRENT-7656D6?style=for-the-badge"/>
-
-### SOLZEN
-
-**Technical Lead**
-
-`March 2026 – Present`
+### Technical Lead · Solzen
 
 - Lead website development and maintenance.
 - Coordinate frontend and backend integration.
-- Handle feature implementation.
-- Manage API integration and debugging.
-- Handle deployment workflows.
-- Improve website performance and reliability.
+- Handle feature implementation, API integration and debugging.
+- Manage deployment workflows and website performance improvements.
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td width="100%">
 
-<img src="https://img.shields.io/badge/INTERNSHIP-087EAC?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NOV_2025—JAN_2026-0891B2?style=flat-square"/>
 
-### FOURKITES
-
-**Backend Developer Intern**
-
-`November 2025 – January 2026`
+### Backend Developer Intern · FourKites
 
 - Developed server-side functionality using Node.js and Express.js.
 - Built REST APIs for client-server communication.
 - Managed MongoDB operations.
-- Implemented authentication and authorization.
-- Worked on input validation and application reliability.
+- Implemented authentication, authorization and input validation.
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="100%">
 
-<img src="https://img.shields.io/badge/INTERNSHIP-008F87?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SEP_2025—OCT_2025-0F766E?style=flat-square"/>
 
-### INTERNPE
-
-**Web Developer Intern**
-
-`September 2025 – October 2025`
+### Web Developer Intern · InternPe
 
 - Built responsive interfaces using HTML, CSS, JavaScript and React.js.
-- Integrated REST APIs.
-- Implemented interactive features.
-- Fixed bugs and improved application usability and performance.
+- Integrated REST APIs and implemented interactive features.
+- Fixed bugs and improved usability and performance.
 
 </td>
 </tr>
@@ -190,70 +100,59 @@ Cloud Computing
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## `04` — PROJECTS I'VE BUILT
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/PROJECT_01-AI_APPLICATION-7656D6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI_%2B_CIVIC_TECH-7C3AED?style=for-the-badge"/>
 
 ### CivicAssist AI
 
-**AI-Powered Municipal Grievance Decision-Support Platform**
+**AI-powered municipal grievance decision-support platform**
 
-A platform designed to simplify complaint analysis and municipal grievance management.
+A platform that helps analyse citizen complaints and supports efficient grievance management.
 
-**Features**
+- Summarises citizen complaints using Gemini API.
+- Classifies issues and recommends the appropriate municipal department.
+- Automates complaint-processing workflows with n8n.
+- Provides AI insights through a responsive dashboard.
 
-- AI-powered complaint summarization.
-- Automatic issue classification.
-- Municipal department recommendations.
-- Automated complaint processing using n8n.
-- Responsive grievance dashboard.
+**Built with**
 
-**Technology Stack**
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&perline=4"/>
-
-`Gemini API` `n8n`
+`React` `Node.js` `Express.js` `MongoDB` `Gemini API` `n8n`
 
 <br/>
 
 <a href="https://grievancepilot.vercel.app">
-<img src="https://img.shields.io/badge/LIVE_DEMO-7656D6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-7C3AED?style=for-the-badge"/>
 </a>
 
 </td>
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/PROJECT_02-FINTECH-087EAC?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FINTECH_%2B_RAG-0891B2?style=for-the-badge"/>
 
 ### Sahayak Nidhi
 
 **Finance Partner Locator**
 
-A platform designed to help users discover relevant financial assistance options and funding opportunities.
+A platform that helps users discover relevant financial assistance options and funding opportunities.
 
-**Features**
+- Helps users discover finance partners.
+- Provides relevant financial assistance information.
+- Uses RAG for context-aware information retrieval.
+- Combines a React frontend with backend APIs and databases.
 
-- Finance partner discovery.
-- Financial assistance information.
-- Context-aware information retrieval.
-- RAG-based information retrieval.
-- React frontend and Express APIs.
-- MongoDB and SQL integration.
+**Built with**
 
-**Technology Stack**
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&perline=4"/>
-
-`JavaScript` `SQL` `RAG`
+`React` `JavaScript` `Node.js` `Express.js` `MongoDB` `SQL` `RAG`
 
 <br/>
 
 <a href="https://sahayak-nidhi.vercel.app">
-<img src="https://img.shields.io/badge/LIVE_DEMO-087EAC?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-0891B2?style=for-the-badge"/>
 </a>
 
 </td>
@@ -261,28 +160,20 @@ A platform designed to help users discover relevant financial assistance options
 <tr>
 <td colspan="2" valign="top">
 
-<img src="https://img.shields.io/badge/PROJECT_03-ARTIFICIAL_INTELLIGENCE-C47BDB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI_%2B_RECRUITMENT-0F766E?style=for-the-badge"/>
 
 ### AI Recruitment Assistant
 
-**AI-Powered Recruitment Platform**
+**AI-powered recruitment platform**
 
-An AI recruitment application that extracts skills, education and experience from resumes using Gemini API.
+An application that extracts skills, education and experience from resumes using Gemini API.
 
-**Features**
+- Extracts candidate information from resumes.
+- Supports candidate matching and interview question recommendations.
+- Generates candidate evaluation summaries.
+- Includes a responsive interface and backend APIs for recruitment workflows.
 
-- Resume information extraction.
-- Candidate matching.
-- Interview question recommendations.
-- Candidate evaluation summaries.
-- Responsive user interface.
-- Backend APIs for recruitment workflows.
-
-**Technology Stack**
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,tailwind&perline=5"/>
-
-`Gemini API`
+**Built with:** `React` `Node.js` `Express.js` `MongoDB` `Gemini API` `Tailwind CSS`
 
 </td>
 </tr>
@@ -290,226 +181,89 @@ An AI recruitment application that extracts skills, education and experience fro
 
 ---
 
-## ⚡ TECHNICAL SKILLS
+## `05` — MILESTONES & ACHIEVEMENTS
 
 <div align="center">
 
 <table>
 <tr>
-<td align="center" width="25%">
+<td align="center" width="50%">
 
-### LANGUAGES
-
-<img src="https://skillicons.dev/icons?i=js,java,python,cpp&perline=2"/>
-
-</td>
-<td align="center" width="25%">
-
-### FRONTEND
-
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind&perline=2"/>
-
-</td>
-<td align="center" width="25%">
-
-### BACKEND
-
-<img src="https://skillicons.dev/icons?i=nodejs,express&perline=2"/>
-
-</td>
-<td align="center" width="25%">
-
-### DATABASES
-
-<img src="https://skillicons.dev/icons?i=mongodb,firebase&perline=2"/>
-
-</td>
-</tr>
-</table>
-
-</div>
-
-### Development Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode&perline=4"/>
-
-</div>
-
-### Core Computer Science
-
-<table>
-<tr>
-<td align="center">Data Structures & Algorithms</td>
-<td align="center">Object-Oriented Programming</td>
-</tr>
-<tr>
-<td align="center">Database Management Systems</td>
-<td align="center">Operating Systems</td>
-</tr>
-<tr>
-<td align="center" colspan="2">Computer Networks</td>
-</tr>
-</table>
-
----
-
-## 🏆 ACHIEVEMENTS
-
-<table>
-<tr>
-<td width="50%" align="center">
-
-### GDG 2026
+### 🏆 GDG 2026
 
 **Hackathon Finalist**
 
 Coimbatore
 
 </td>
-<td width="50%" align="center">
+<td align="center" width="50%">
 
-### SRM TRICHY
+### ⚡ SRM Trichy
 
 **24-Hour Hackathon Finalist**
 
 </td>
 </tr>
 <tr>
-<td width="50%" align="center">
+<td align="center" width="50%">
 
-### WORLDQUANT BRAIN
+### 🌍 WorldQuant Brain
 
-**Top 1,000 Participants**
+**Selected among the Top 1,000 participants**
 
 Online Coding Challenge
 
 </td>
-<td width="50%" align="center">
+<td align="center" width="50%">
 
-### IIIT TIRUCHIRAPPALLI
+### 🎓 IIIT Tiruchirappalli
 
-**Training & Placement Cell Representative**
-
-</td>
-</tr>
-</table>
-
----
-
-## 📜 CERTIFICATIONS
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/01-7656D6?style=flat-square"/>
-
-**Web Development Fundamentals**
-
-IBM SkillsBuild
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/02-087EAC?style=flat-square"/>
-
-**AI Engineer Certificate**
-
-OneRoadmap
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/03-008F87?style=flat-square"/>
-
-**Introduction to Cloud Computing**
-
-NPTEL
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/04-C47BDB?style=flat-square"/>
-
-**Java Basic and Fundamentals**
-
-Udemy
+**Training and Placement Cell Representative**
 
 </td>
 </tr>
 </table>
-
----
-
-## 📊 GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vigneshrs763&show_icons=true&hide_border=true&bg_color=151326&title_color=A78BFA&icon_color=38BDF8&text_color=E6E6FA"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vigneshrs763&layout=compact&hide_border=true&bg_color=151326&title_color=A78BFA&text_color=E6E6FA"/>
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=vigneshrs763&theme=transparent&hide_border=true&background=151326&ring=A78BFA&fire=38BDF8&currStreakLabel=A78BFA"/>
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=vigneshrs763&bg_color=151326&color=A78BFA&line=38BDF8&point=FFFFFF&area=true&hide_border=true"/>
 
 </div>
 
 ---
 
-## 🌱 CURRENTLY EXPLORING
+## `06` — CERTIFICATIONS
 
-<table>
-<tr>
-<td align="center" width="25%">
-
-☁️
-
-**Cloud Computing**
-
-</td>
-<td align="center" width="25%">
-
-🤖
-
-**AI Integration**
-
-</td>
-<td align="center" width="25%">
-
-⚙️
-
-**Backend Engineering**
-
-</td>
-<td align="center" width="25%">
-
-🧠
-
-**DSA in C++**
-
-</td>
-</tr>
-</table>
+- **Web Development Fundamentals** — IBM SkillsBuild
+- **AI Engineer Certificate** — OneRoadmap
+- **Introduction to Cloud Computing** — NPTEL
+- **Java Basic and Fundamentals** — Udemy
 
 ---
 
+## `07` — CONTRIBUTION ACTIVITY
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:19132F,50:49318A,100:087EAC&height=150&section=footer&text=BUILD%20%7C%20LEARN%20%7C%20INNOVATE&fontSize=24&fontColor=FFFFFF&fontAlignY=65"/>
+<img width="100%" src="https://raw.githubusercontent.com/vigneshrs763/vigneshrs763/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution graph"/>
 
-### THANK YOU FOR VISITING MY PROFILE!
+</div>
 
-**VIGNESH R S**
+> If the contribution animation is not visible yet, first enable the GitHub Actions workflow included with this README. It generates the animation and publishes it to the `output` branch.
 
-*Building meaningful software, one project at a time.*
+---
+
+## `08` — LET'S CONNECT
+
+<div align="center">
+
+<a href="https://github.com/vigneshrs763">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**Open to learning, collaborating and building meaningful software.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090B18,45:34205F,100:087EAC&height=130&section=footer&animation=fadeIn"/>
 
 </div>
