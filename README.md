@@ -253,16 +253,6 @@ Online Coding Challenge
 
 <br/>
 
-### GitHub Statistics
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vigneshrs763&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vigneshrs763&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages"/>
-
-<br/><br/>
-
-
-
 </div>
 
 <h2 align="center">🐍 My GitHub Contributions</h2>
@@ -270,14 +260,6 @@ Online Coding Challenge
 <div align="center">
   <img width="95%" src="https://raw.githubusercontent.com/vigneshrs763/vigneshrs763/output/github-contribution-grid-snake.svg" />
   
-</div>
-
-## 💻 Most Used Programming Languages
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vigneshrs763&layout=donut&theme=tokyonight&hide_border=true&langs_count=8" height="200"/>
-
 </div>
 
 ---
