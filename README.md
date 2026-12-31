@@ -272,6 +272,14 @@ Online Coding Challenge
   
 </div>
 
+## 💻 Most Used Programming Languages
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vigneshrs763&layout=donut&theme=tokyonight&hide_border=true&langs_count=8" height="200"/>
+
+</div>
+
 ---
 
 ## `08` — LET'S CONNECT
