@@ -261,9 +261,7 @@ Online Coding Challenge
 
 <br/><br/>
 
-### Contribution Calendar Animation
 
-<img width="100%" src="https://raw.githubusercontent.com/vigneshrs763/vigneshrs763/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution calendar"/>
 
 </div>
 
@@ -271,6 +269,7 @@ Online Coding Challenge
 
 <div align="center">
   <img width="95%" src="https://raw.githubusercontent.com/vigneshrs763/vigneshrs763/output/github-contribution-grid-snake.svg" />
+  
 </div>
 
 ---
