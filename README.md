@@ -1,695 +1,205 @@
-<!-- ========================================================= -->
-<!--                     GITHUB PROFILE README                 -->
-<!-- ========================================================= -->
+<div align="center">
 
-<h1 align="center">
-  Hi 👋, I'm Vignesh R S
-</h1>
+<br/>
 
-<h3 align="center">
-🚀 Full Stack Developer | MERN Stack | Cloud Computing | DSA Enthusiast
-</h3>
+# VIGNESH R S
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3500&pause=1000&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub+Profile!;Full+Stack+Developer;MERN+Stack+Developer;Building+Scalable+Applications;Learning+Cloud+Computing;Problem+Solver;Future+Software+Engineer;Always+Learning+Something+New!" />
-</p>
- 
----
+### SOFTWARE DEVELOPER · FULL STACK ENGINEER
 
-<p align="center">
+**Engineering ideas into intelligent digital experiences.**
 
-<img src="https://img.shields.io/badge/Always%20Learning-24292F?style=for-the-badge&logo=bookstack&logoColor=white"/>
+<br/>
 
-<img src="https://img.shields.io/badge/MERN%20Stack-24292F?style=for-the-badge&logo=mongodb&logoColor=00ED64"/>
+<img src="https://img.shields.io/badge/FOCUS-FULL%20STACK-FF8A3D?style=flat-square"/>
+<img src="https://img.shields.io/badge/INTEREST-AI%20ENGINEERING-FF8A3D?style=flat-square"/>
+<img src="https://img.shields.io/badge-EXPLORING-CLOUD-FF8A3D?style=flat-square"/>
 
-<img src="https://img.shields.io/badge/Cloud%20Computing-24292F?style=for-the-badge&logo=amazonaws&logoColor=FF9900"/>
+<br/><br/>
 
-<img src="https://img.shields.io/badge/Open%20Source-24292F?style=for-the-badge&logo=github&logoColor=white"/>
+[PROJECTS](#02--selected-work) &nbsp; / &nbsp; [TECH STACK](#03--technical-arsenal) &nbsp; / &nbsp; [EXPERIENCE](#04--experience)
 
-<img src="https://img.shields.io/badge/System%20Design-24292F?style=for-the-badge&logo=diagramsdotnet&logoColor=blue"/>
-
-<img src="https://img.shields.io/badge/Backend%20Development-24292F?style=for-the-badge&logo=nodedotjs&logoColor=3C873A"/>
-
-<img src="https://img.shields.io/badge/DSA%20in%20C++-24292F?style=for-the-badge&logo=cplusplus&logoColor=00599C"/>
-
-</p>
+</div>
 
 ---
 
-# 💡 Developer Motto
+<h2 align="center">01 / THE DEVELOPER</h2>
 
-> **"Building meaningful software by learning, creating, and improving every single day."**
+I'm Vignesh R S, a Computer Science Engineering student at the Indian Institute of Information Technology, Tiruchirappalli.
 
----
+I build full-stack applications, integrate AI into practical solutions and work on backend systems that solve real-world problems.
 
-# 👨‍💻 About Me
+Currently working as a Technical Lead at Solzen, with previous internship experience at FourKites and InternPe.
 
-```yaml
-Name:        Vignesh R S
-Education:   B.Tech Computer Science Engineering
-Role:        Full Stack Developer
-Current:     MERN Stack + Cloud Computing
-Focus:       DSA | Backend | System Design
-Goal:        Software Engineer
-Country:     India 
-```
+<br/>
 
----
+<div align="center">
 
-# 🚀 What I'm Currently Doing
+| 01 / ROLE | 02 / EDUCATION | 03 / INTEREST |
+|:---:|:---:|:---:|
+| Technical Lead | B.Tech CSE | Full Stack |
+| Solzen | IIIT Tiruchirappalli | AI & Cloud |
 
-- 🌱 Learning **MERN Stack Development**
-- ☁️ Exploring **AWS Cloud Computing**
-- 💻 Practicing **Data Structures & Algorithms in C++**
-- 📚 Strengthening **Operating Systems, DBMS, OOPs & Computer Networks**
-- 🚀 Building real-world full stack applications
-- 🤝 Looking forward to contributing to Open Source
-- 🎯 Preparing for Software Engineering Internships
+</div>
 
 ---
 
-# 🛠 Tech Stack
+<h2 align="center">02 / SELECTED WORK</h2>
 
-## 👨‍💻 Programming Languages
+### 01. CivicAssist AI
 
-<p align="center">
+`AI ENGINEERING` `FULL STACK`
 
-<img src="https://skillicons.dev/icons?i=cpp"/>
+An AI-powered municipal grievance decision-support platform.
 
-<img src="https://skillicons.dev/icons?i=java"/>
+- Developed a system for complaint analysis and management.
+- Integrated Gemini API for complaint summarization and classification.
+- Built automated complaint processing using n8n.
+- Developed a responsive grievance dashboard.
 
-<img src="https://skillicons.dev/icons?i=js"/>
+**Stack:** React · Node.js · Express.js · MongoDB · Gemini API · n8n
 
-<img src="https://skillicons.dev/icons?i=python"/>
-
-</p>
-
----
-
-## 🎨 Frontend
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=html"/>
-
-<img src="https://skillicons.dev/icons?i=css"/>
-
-<img src="https://skillicons.dev/icons?i=tailwind"/>
-
-<img src="https://skillicons.dev/icons?i=react"/>
-
-<img src="https://skillicons.dev/icons?i=nextjs"/>
-
-<img src="https://skillicons.dev/icons?i=vite"/>
-
-</p>
+[↗ LIVE PROJECT](https://grievancepilot.vercel.app)
 
 ---
 
-## ⚙ Backend
+### 02. Sahayak Nidhi
 
-<p align="center">
+`FINTECH` `RAG` `FULL STACK`
 
-<img src="https://skillicons.dev/icons?i=nodejs"/>
+A finance partner locator designed to help users discover relevant financial assistance opportunities.
 
-<img src="https://skillicons.dev/icons?i=express"/>
+- Developed the React frontend and Express backend.
+- Integrated MongoDB and SQL for data management.
+- Implemented RAG for context-aware financial information retrieval.
 
-<img src="https://skillicons.dev/icons?i=firebase"/>
+**Stack:** React · JavaScript · Node.js · Express.js · MongoDB · SQL · RAG
 
-</p>
-
----
-
-## 🗄 Database
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=mongodb"/>
-
-<img src="https://skillicons.dev/icons?i=mysql"/>
-
-</p>
+[↗ LIVE PROJECT](https://sahayak-nidhi.vercel.app)
 
 ---
 
-## ☁ Cloud & DevOps
+### 03. AI Recruitment Assistant
 
-<p align="center">
+`ARTIFICIAL INTELLIGENCE` `WEB DEVELOPMENT`
 
-<img src="https://skillicons.dev/icons?i=aws"/>
+An AI-powered recruitment platform that extracts candidate information from resumes.
 
-<img src="https://skillicons.dev/icons?i=docker"/>
+- Integrated Gemini API for resume information extraction.
+- Developed candidate matching functionality.
+- Implemented interview question recommendations and candidate summaries.
+- Built responsive interfaces and backend APIs.
 
-<img src="https://skillicons.dev/icons?i=linux"/>
-
-<img src="https://skillicons.dev/icons?i=githubactions"/>
-
-</p>
-
----
-
-## 🛠 Tools
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=git"/>
-
-<img src="https://skillicons.dev/icons?i=github"/>
-
-<img src="https://skillicons.dev/icons?i=vscode"/>
-
-<img src="https://skillicons.dev/icons?i=postman"/>
-
-<img src="https://skillicons.dev/icons?i=npm"/>
-
-</p>
+**Stack:** React · Node.js · Express.js · MongoDB · Gemini API · Tailwind CSS
 
 ---
 
-# 📚 Currently Learning
+<h2 align="center">03 / TECHNICAL ARSENAL</h2>
 
-| Technology | Progress |
-|------------|----------|
-| MERN Stack | ███████░░ 70% |
-| AWS Cloud | █████░░░░ 45% |
-| Docker | ████░░░░░ 35% |
-| DevOps | ███░░░░░░ 35% |
-| System Design | ████░░░░░ 40% |
-| DSA | ███████░░ 55% |
+<div align="center">
 
----
+**LANGUAGES**
 
-# 💼 Areas of Interest
+<img src="https://skillicons.dev/icons?i=js,java,python,cpp" />
 
-- 💻 Full Stack Development
-- ☁ Cloud Computing
-- 📊 Backend Development
-- ⚙ REST APIs
-- 🤖 AI Powered Applications
-- 📱 Responsive Web Applications
-- 🚀 Software Engineering
-- 🌐 Open Source
+<br/><br/>
 
----
+**FRONTEND**
 
-# 🎯 2026 Mission
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind" />
 
-- ✅ Solve 200+ DSA Problems
-- ✅ Master MERN Stack
-- 🔄 Learn Docker
-- 🔄 Learn AWS
-- 🔄 Learn DevOps
-- 🔄 Build Production Ready Projects
-- 🔄 Open Source Contributions
-- 🔄 Software Engineering Internship
-- 🔄 Improve System Design Skills
+<br/><br/>
+
+**BACKEND & DATABASE**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase" />
+
+<br/><br/>
+
+**DEVELOPMENT TOOLS**
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode" />
+
+</div>
+
+**Core Concepts:** Data Structures & Algorithms · OOP · DBMS · Operating Systems · Computer Networks
 
 ---
 
-# 📈 Development Journey
+<h2 align="center">04 / EXPERIENCE</h2>
 
-```text
-HTML/CSS
-      │
-      ▼
-JavaScript
-      │
-      ▼
-React
-      │
-      ▼
-Node.js
-      │
-      ▼
-Express
-      │
-      ▼
-MongoDB
-      │
-      ▼
-AWS + Docker
-      │
-      ▼
-Software Engineer 🚀
-```
+### SOLZEN
+**Technical Lead**  
+`MAR 2026 — PRESENT`
 
----
+- Lead website development and maintenance.
+- Coordinate frontend and backend integration.
+- Handle API integration, debugging and deployment workflows.
 
-# 💬 Favorite Quote
+### FOURKITES
+**Backend Developer Intern**  
+`NOV 2025 — JAN 2026`
 
-> **"Success doesn't come from what you know. It comes from what you consistently build."**
+- Developed server-side functionality using Node.js and Express.js.
+- Managed MongoDB operations.
+- Implemented authentication, authorization and input validation.
+
+### INTERNPE
+**Web Developer Intern**  
+`SEP 2025 — OCT 2025`
+
+- Developed responsive web interfaces.
+- Integrated REST APIs.
+- Implemented interactive features and fixed bugs.
 
 ---
 
-# 🤝 Open Source
+<h2 align="center">05 / RECOGNITION</h2>
 
-I'm always interested in collaborating on
-
-- Full Stack Projects
-- Open Source
-- Hackathons
-- AI Applications
-- Web Development
-- Cloud Projects
-
----
-# 🚀 Featured Projects
+- Finalist — GDG 2026 Hackathon, Coimbatore.
+- Finalist — SRM Trichy 24-Hour Hackathon.
+- Top 1,000 — WorldQuant Brain Online Coding Challenge.
+- Training and Placement Cell Representative — IIIT Tiruchirappalli.
+- Active contributor to open-source projects.
 
 ---
 
-## 🎓 Student Management System
+<h2 align="center">06 / CERTIFICATIONS</h2>
 
-A responsive web application to manage student records, attendance, grades, and analytics.
-
-### Features
-
-- 👨‍🎓 Student Records
-- 📅 Attendance Management
-- 📊 Interactive Dashboard
-- 📈 Analytics Charts
-- 📱 Responsive UI
-
-### Tech Stack
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js" />
-</p>
-
-📌 Repository:
-https://github.com/vigneshrs763/studentmanagement_system
+| Certification | Organization |
+|---|---|
+| Web Development Fundamentals | IBM SkillsBuild |
+| AI Engineer Certificate | OneRoadmap |
+| Introduction to Cloud Computing | NPTEL |
+| Java Basic and Fundamentals | Udemy |
 
 ---
 
-## 🛍️ ShopEasy – E-Commerce Platform
+<h2 align="center">07 / GITHUB ACTIVITY</h2>
 
-A modern online e-commerce platform that allows customers to browse products, shop online, and manage their orders, with dedicated admin portals for managing products, customers, and orders.
+<div align="center">
 
-### Features
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vigneshrs763&show_icons=true&hide_border=true&bg_color=101112&title_color=FF8A3D&icon_color=FF8A3D&text_color=E6E6E6"/>
 
-- 🛒 **Online Shopping** – Browse products and explore categories.
-- 🔍 **Product Search** – Find products easily.
-- 👤 **User Authentication** – Secure customer registration and login.
-- 📦 **Order Management** – Place orders and track order details.
-- 🛠️ **Admin Portal** – Manage products, users, and customer orders.
-- 📊 **Admin Dashboard** – Monitor products, orders, and store activities.
-- 📱 **Responsive Design** – Works on desktop, tablet, and mobile devices.
-- 💾 **SQL Database** – Store and manage product, customer, and order information.
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vigneshrs763&layout=compact&hide_border=true&bg_color=101112&title_color=FF8A3D&text_color=E6E6E6"/>
 
+<br/><br/>
 
-### 💻 Tech Stack
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=vigneshrs763&bg_color=101112&color=FF8A3D&line=FF8A3D&point=FFFFFF&area=true&hide_border=true"/>
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,firebase,docker,git,github,mysql" />
-</p>
-
-📌 Repository
-https://github.com/vigneshrs763/shopeasy
+</div>
 
 ---
 
----
+<div align="center">
 
-## 🏛️ CivicAssist AI
+<br/>
 
-An AI-powered municipal grievance decision support system that assists grievance officers by analyzing citizen complaints, generating concise summaries, identifying the primary issue, recommending the appropriate municipal department, and providing explainable AI insights.
+### IDEAS → CODE → IMPACT
 
-### ✨ Features
+**Always building. Always learning.**
 
-- 🤖 AI-powered Complaint Analysis
-- 📝 Automatic Complaint Summarization
-- 🎯 Issue Classification
-- 🏢 Department Recommendation
-- 💡 Explainable AI Reasoning
-- ⚡ n8n Workflow Automation
-- 📊 Officer Dashboard
-- 🔐 Secure Authentication
-- 📁 Complaint Management
+<br/>
 
-### 🛠️ Tech Stack
+*Thanks for exploring my developer space.*
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,firebase,docker,git,github" />
-</p>
-
-**AI & Automation**
-- Google Gemini API
-- n8n Workflow Automation
-
-### 📌 Repository
-
-https://github.com/vigneshrs763/CivicAssist_AI
-
----
-
-
----
-
-# 🏆 Achievements
-
-🥈 Finalist – SRM Trichy 24-Hour Hackathon
-
-🏅 Built multiple Full Stack Applications
-
-💻 Strong foundation in MERN Stack
-
-📚 Continuously improving Data Structures & Algorithms
-
-☁️ Exploring Cloud Computing & DevOps
-
-🚀 Passionate about Software Engineering
-
----
-
-# 📜 Certifications
-
-✅ IBM SkillsBuild – Web Development Fundamentals
-
-✅ Algouniversity-Successful Completion of its Dynammic Programming 
-
-✅AI engineer certificate from OneRoadmap
-
-✅ Courseera-Google Cybersecurity certificate
-
-
-
----
-
-# 📅 My Coding Journey
-
-```text
-2024
-│
-├── Started Programming
-├── Learned HTML & CSS
-├── JavaScript Basics
-│
-2025
-│
-├── React
-├── Node.js
-├── Express
-├── MongoDB
-├── Firebase
-│
-2026
-│
-├── MERN Stack
-├── AWS Cloud
-├── Docker
-├── DevOps
-├── AI Projects
-└── Open Source
-```
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img
-    src="https://github-readme-streak-stats-eight.vercel.app/?user=vigneshrs763&theme=dark&hide_border=true&border_radius=10"
-    alt="GitHub Streak"
-  />
-</p>
-
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vigneshrs763&theme=tokyo-night"/>
-
-</p>
-
----
-
----
-
-# 🐍 Contribution Snake
-
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/vigneshrs763/vigneshrs763/output/github-contribution-grid-snake.svg"/>
-
-</p>
-
----
-
-# 📈 Contribution Summary
-
-✔ GitHub Stats
-
-✔ Contribution Graph
-
-✔ Current Streak
-
-✔ Top Languages
-
-✔ Repository Activity
-
-✔ Profile Views
-
-✔ Open Source Journey
-
----
-
-# 💡 Fun Fact
-
-```cpp
-while(alive)
-{
-    Learn();
-    Build();
-    Improve();
-    Repeat();
-}
-```
-
----
-
-# 🌟 Developer Philosophy
-
-> "Small improvements every day eventually lead to remarkable results."
-
----
-
-# 📌 Current Focus
-
-✔ MERN Stack
-
-✔ Backend Development
-
-✔ Cloud Computing
-
-✔ Docker
-
-✔ DevOps
-
-✔ System Design
-
-✔ Open Source
-
-✔ Software Engineering
-
----
-
-# 🎯 Available For
-
-✅ Software Engineering Internships
-
-✅ Full Stack Development
-
-✅ Freelance Projects
-
-✅ Open Source Collaboration
-
-✅ Hackathons
-
----
-
-# 📬 Connect With Me
-
-<p align="center">
-
-<a href="mailto:rsvignesh141@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/vignesh-r-s-74285b332">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/vigneshrs763">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</p>
-
----
-
-# 🌎 Portfolio
-
-> 🚧 **Currently building my personal portfolio website.**
->
-> It will showcase my projects, achievements, certifications, resume, and technical blogs.
-
----
-
-# 💻 Development Workflow
-
-```text
-      Idea 💡
-         │
-         ▼
-     Research 📚
-         │
-         ▼
-      Planning 📝
-         │
-         ▼
-      Coding 💻
-         │
-         ▼
-      Testing 🧪
-         │
-         ▼
-      Deployment 🚀
-         │
-         ▼
-Continuous Improvement 🔄
-```
-
----
-
-# 📊 Coding Principles
-
-```cpp
-class Developer
-{
-public:
-
-    void Learn()
-    {
-        cout<<"Always Learning"<<endl;
-    }
-
-    void Build()
-    {
-        cout<<"Create Useful Projects"<<endl;
-    }
-
-    void Improve()
-    {
-        cout<<"Become Better Every Day"<<endl;
-    }
-
-    void Repeat()
-    {
-        while(true)
-        {
-            Learn();
-            Build();
-            Improve();
-        }
-    }
-};
-```
-
----
-
-# 🚀 My Development Philosophy
-
-```text
-Learn 📚
-
-↓
-
-Build 💻
-
-↓
-
-Break 💥
-
-↓
-
-Debug 🛠
-
-↓
-
-Improve 🚀
-
-↓
-
-Repeat 🔄
-```
-
----
-
-# 📈 2026 Progress
-
-| Goal | Status |
-|------|--------|
-| MERN Stack | 🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜ |
-| DSA | 🟩🟩🟩🟩🟩🟩⬜⬜ |
-| Cloud Computing | 🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜ |
-| Docker | 🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜ |
-| DevOps | 🟩🟩⬜⬜⬜⬜⬜⬜⬜ |
-| Open Source | 🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜ |
-| System Design | 🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜ |
-
----
-
-# 🌟 What You'll Find Here
-
-📂 Real World Projects
-
-💻 Full Stack Applications
-
-⚙ Backend APIs
-
-☁ Cloud Learning
-
-📚 Notes & Learning
-
-🚀 Hackathon Projects
-
-🧩 Problem Solving
-
-🤝 Open Source Contributions
-
----
-
-# 🎯 Career Objective
-
-> Aspiring Software Engineer passionate about building scalable applications, solving complex problems, and continuously learning modern technologies to create impactful software.
-
----
-
-# 📖 Quote I Follow
-
-> **"Discipline beats motivation. Consistency builds success."**
-
----
-
-# ❤️ Thanks for Visiting
-
-<p align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+GitHub!;Happy+Coding!;Let's+Build+Something+Awesome!;Keep+Learning+Keep+Growing!" />
-
-</p>
-
----
-
-<p align="center">
-
-### ⭐ If you like my work, consider giving a star to my repositories!
-
-</p>
-
----
-
-<p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,50:4f8cff,100:00d4ff&height=120&section=footer"/>
-
-</p>
+</div>
