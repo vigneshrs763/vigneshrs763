@@ -237,15 +237,35 @@ Online Coding Challenge
 
 ---
 
-## `07` — CONTRIBUTION ACTIVITY
+## `07` — GITHUB ACTIVITY & STATISTICS
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/vigneshrs763/vigneshrs763/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution graph"/>
+### Contribution Overview
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vigneshrs763&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph"/>
+
+<br/>
+
+### Contribution Streak
+
+<img width="70%" src="https://streak-stats.demolab.com?user=vigneshrs763&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+
+<br/>
+
+### GitHub Statistics
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vigneshrs763&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vigneshrs763&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages"/>
+
+<br/><br/>
+
+### Contribution Calendar Animation
+
+<img width="100%" src="https://raw.githubusercontent.com/vigneshrs763/vigneshrs763/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution calendar"/>
 
 </div>
-
-> If the contribution animation is not visible yet, first enable the GitHub Actions workflow included with this README. It generates the animation and publishes it to the `output` branch.
 
 ---
 
